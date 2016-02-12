@@ -4,11 +4,11 @@ GUI application faciliates to perform the comparison of given two data sets. GUI
  
 ![startup](https://dl.dropboxusercontent.com/u/10018463/github_wiki_pages/step1_gui.PNG)
 
-After executing this command, GUI starts:
+GUI starts after executing this command:
 
 ![GUI](https://dl.dropboxusercontent.com/u/10018463/github_wiki_pages/step2_gui.PNG)
 
-After setting the parameters (for details [here]()), clicking on run enables the comparison.
+After setting the parameters (for details [here]()), the comparison starts by clicking run button.
 
 
 
