@@ -1,0 +1,14 @@
+GUI application faciliates to perform the comparison of given two data sets. GUI can be started by running a command prompt on a folder that contains scoring_pipeline-X.Y.Z.jar (X.Y.Z shows the current version number). On the command prompt, the following line needs to be executed:
+
+> java -cp scoring_pipeline-1.0.jar main.ScorePipelineStarter
+ 
+![startup](https://dl.dropboxusercontent.com/u/10018463/github_wiki_pages/step1_gui.PNG)
+
+After executing this command, GUI starts:
+
+![GUI](https://dl.dropboxusercontent.com/u/10018463/github_wiki_pages/step2_gui.PNG)
+
+After setting the parameters (for details [here]()), clicking on run enables the comparison.
+
+
+
