@@ -21,7 +21,7 @@
 
 `Transformaton` enables intensity transformation of peaks. Currently, there are three options avaliable: none, log2 or square root transformation of peak intensities.
 
-`Noise filter` enables noise filtering, removing sparse peaks. Currently, there are three options avaliable: none, [pride-asap](https://github.com/compomics/pride-asa-pipeline) -adaptive noise filtering, topN intense peak selection and discarding peaks with less than x% of precursor intensity
+`Noise filter` enables noise filtering, removing peaks. Currently, there are three options avaliable: none, [pride-asap](https://github.com/compomics/pride-asa-pipeline) -adaptive noise filtering, topN intense peak selection and discarding peaks with less than x% of precursor intensity
 
 `Number of peaks cutoff` is required for `topN intense peak selection`: a number of peaks with top intensity to keep on spectrum.
 
