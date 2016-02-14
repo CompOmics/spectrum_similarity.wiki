@@ -8,7 +8,7 @@ GUI starts after executing this command:
 
 ![GUI](https://dl.dropboxusercontent.com/u/10018463/github_wiki_pages/step2_gui.PNG)
 
-After setting the parameters (for details [here]()), the comparison starts by clicking run button.
+After setting the parameters (for details [here](Setting parameters of the GUI for the comparison of cumulative binomial derived scoring function)), the comparison starts by clicking run button.
 
 
 
