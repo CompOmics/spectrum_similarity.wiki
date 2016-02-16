@@ -1,7 +1,7 @@
 ## Input & Output
-`Select the spectra directory` is the path that contains spectra (currently supporting mgf files) 
+`Select the spectra directory` is the path that contains spectra (currently supporting mgf files).
 
-`Select the comparison spectra directory` is the path that contains spectra in the comparison data set (currently supporting mgf files) 
+`Select the comparison spectra directory` is the path that contains spectra in the comparison data set (currently supporting mgf files).
 
 `Select the output directory` is the path where output text file is stored. 
 
@@ -21,9 +21,9 @@
 
 `Transformation` enables intensity transformation of peaks. Currently, there are three options avaliable: none, log2 or square root transformation of peak intensities.
 
-`Noise filter` enables noise filtering by removing peaks. Currently, there are three options avaliable: none, [pride-asap](https://github.com/compomics/pride-asa-pipeline) -adaptive noise filtering, topN intense peak selection and discarding peaks with less than x% of precursor intensity
+`Noise filter` enables noise filtering by removing peaks. Currently, there are three options avaliable: none, [pride-asap](https://github.com/compomics/pride-asa-pipeline)-adaptive noise filtering, topN intense peak selection and discarding peaks with less than x% of precursor intensity
 
-`Number of peaks cutoff` is required for `topN intense peak selection` a number of peaks with top intensity to keep in spectrum.
+`Number of peaks cutoff` is required for `topN intense peak selection` a number of peaks with top intensity to keep in a spectrum.
 
 `Peak intensity cutoff (%)` is required for `discarding peaks with less than x% of the precursor intensity`: the percentage value of the precursor intensity in order to keep any peak larger than this percentaged value.
 
