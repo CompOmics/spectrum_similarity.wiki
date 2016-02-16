@@ -12,7 +12,7 @@
 
 `Fragment tolerance` enables the matching peaks of both spectra within this given fragment tolerance (in Da).
 
-`Consider only the 5 neighbour slice` enables the comparison of the spectra coming from the closer slices on gel runs. The slice name must be part of the file name of a given mgf spectra, separated by "_". the index of the slice number of the mgf file must be given on `File name slice index`. For example, `ni_hq_Goat_taenia_hydatigena_rt_1.mgf` shows that the mgf comes from slice number 1 and the slice index is 6, note that indexing starts from 0. 
+`Consider only the 5 neighbour slice` enables the comparison of the spectra coming from the closer slices on gel runs. The slice name must be part of the file name of a given mgf spectra, separated by "_". the index of the slice number of the mgf file must be given on `File name slice index`. For example, *ni_hq_Goat_taenia_hydatigena_rt_1.mgf* shows that the mgf comes from *slice number 1* and the *slice index* is *6*, note that indexing starts from 0. 
 
 
 ### Preprocessing 
