@@ -6,7 +6,7 @@
 `Select the output directory` is the path where output text file is stored. 
 
 ## Pipeline parameters
-`Compare spectra regardless of charge` enables the comparison of spectra with the same precursor charge. If this option is not checked, a spectrum is compared to another one ignoring the precursor charge.
+`Compare spectra regarding to precursor charge` enables the comparison of spectra with the same precursor charge. If this option is not checked, a spectrum is compared to another one ignoring the precursor charge.
 
 `Precursor tolerance` enables the comparison of spectra within this precursor tolerance (in ppm) against a spectrum of the comparison data set. If this value is set to 0.0, the precursor tolerance option is ignored, and any spectrum is compared.
 
