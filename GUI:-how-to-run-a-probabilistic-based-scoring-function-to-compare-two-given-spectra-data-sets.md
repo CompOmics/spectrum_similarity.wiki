@@ -10,7 +10,7 @@ The GUI starts after executing this command:
 
 ![GUI](https://dl.dropboxusercontent.com/u/10018463/github_wiki_pages/comparison/step2_pairwiseGUI.PNG)
 
-**2-Set the parameters**: The details on the parameters can be found [here](https://github.com/compomics/spectrum_similarity/wiki/Setting-parameters-of-the-GUI-for-the-comparison-of-cumulative-binomial-derived-scoring-function).
+**2-Set the parameters**: The details on the parameters can be found [here](https://github.com/compomics/spectrum_similarity/wiki/Setting-parameters-of-the-GUI-application).
 
 **3-Run**: Click the `run` button to start the comparison.
 
